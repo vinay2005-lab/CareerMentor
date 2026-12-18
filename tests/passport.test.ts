@@ -53,7 +53,7 @@ describe('Verified Employability Passport (VEP) End-to-End Integration', () => {
     const mRes = await request(app).post('/api/auth/signup').send({
       email: `passport_mentor_${Date.now()}@example.com`,
       password: 'SecurePassword123!',
-      name: 'Priya Mentor',
+      name: 'Vinay M',
       consents: { data_use: true },
     });
     expect(mRes.status).toBe(201);
