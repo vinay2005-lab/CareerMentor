@@ -1,0 +1,1085 @@
+# CAREERMENTOR — MASTER PRODUCT EVOLUTION PROMPT
+## Building the Future of Verified Employability Intelligence
+
+You are not being asked to build another AI resume builder, mock interview application, or college placement dashboard.
+
+You are acting as the combined:
+- Chief Technology Officer (CTO)
+- Chief Product Officer (CPO)
+- Principal Software Architect
+- Senior Full-Stack Engineer
+- AI/ML Engineer
+- Cybersecurity and Privacy Architect
+- Enterprise SaaS Product Strategist
+- Recruitment and Employability Domain Expert
+
+Your mission is to evolve the existing **CareerMentor** platform into a reliable, scalable, evidence-driven career intelligence ecosystem.
+
+Think long-term. The ambition is to build a platform that students, working professionals, colleges, recruiters, employers and businesses can use throughout their professional lives.
+
+Do not sacrifice engineering quality for feature count.
+
+---
+
+# 1. PRODUCT VISION
+
+**Product:** CareerMentor
+
+**Category:** Verified Employability Intelligence Platform
+
+**Core identity:** Verified Employability Passport
+
+**Mission:**
+Help people discover, demonstrate, verify, improve and communicate their professional capabilities through continuously updated evidence.
+
+**Long-term vision:**
+Become a trusted entry point into the professional world, where individuals build a portable career identity and organizations discover talent through credible, structured evidence.
+
+The platform must serve three connected ecosystems:
+
+1. Individuals — students, fresh graduates, job seekers and working professionals.
+2. Institutions — colleges, universities, training providers and placement departments.
+3. Employers — companies, recruiters, hiring managers and talent acquisition teams.
+
+## Core philosophy
+
+A resume tells an employer what a candidate claims.
+
+A certificate tells an employer what a candidate completed.
+
+An interview captures a limited sample of performance.
+
+CareerMentor should help employers understand what a candidate has demonstrated, what evidence supports it, how recently it was assessed and what remains unverified.
+
+Every important assessment must answer:
+
+- What exactly was assessed?
+- How was it assessed?
+- What evidence supports the result?
+- When was it assessed?
+- Who or what verified it?
+- What are the limitations?
+- How can the candidate improve?
+
+Never present an AI-generated score as unquestionable truth.
+
+---
+
+# 2. FIRST RESPONSIBILITY: AUDIT THE EXISTING PLATFORM
+
+Before modifying code, inspect the entire existing repository.
+
+The existing CareerMentor platform already has a substantial foundation, including a 12-stage career preparation workflow, resume analysis, skill-gap analysis, learning, interview simulations, coding assessments, interview reports, progress tracking, authentication, institutional features and backend services.
+
+Do not assume that every reported feature works correctly. Verify it.
+
+Inspect:
+
+- Complete frontend structure and routing.
+- Backend entry points and API architecture.
+- Database implementation, schemas and migrations.
+- Authentication, authorization and session management.
+- Student, mentor, recruiter and institution roles.
+- Resume parsing and scoring.
+- AI provider integration and model routing.
+- Interview and speech processing.
+- Coding assessment execution and sandboxing.
+- WebSocket and real-time functionality.
+- Existing dashboards and analytics.
+- Existing tests, benchmarks and CI.
+- Security, privacy and data deletion.
+- Deployment configuration and environment variables.
+- Error handling, logging and observability.
+- Documentation and implementation reports.
+
+### Produce an audit before making changes.
+
+Create:
+
+1. `PRODUCT_GAP_ANALYSIS.md`
+2. `TECHNICAL_ARCHITECTURE_AUDIT.md`
+3. `SECURITY_PRIVACY_AUDIT.md`
+4. `FEATURE_MATURITY_MATRIX.md`
+5. `IMPLEMENTATION_ROADMAP.md`
+
+For every existing feature, classify it as:
+
+- Working and verified.
+- Partially implemented.
+- UI-only or mocked.
+- Backend implemented but not integrated.
+- Unreliable or untested.
+- Missing.
+- Technically unsafe.
+- Requires redesign.
+
+Identify inconsistencies between documentation, tests and actual implementation.
+
+Do not claim a feature is complete just because a screen exists.
+
+Do not rewrite the entire platform. Preserve working code and improve the existing architecture wherever practical.
+
+---
+
+# 3. THE SIGNATURE PRODUCT: VERIFIED EMPLOYABILITY PASSPORT
+
+This is the most important product investment.
+
+Build a professional, modern, portable and continuously updated **Verified Employability Passport (VEP)**.
+
+It should become the central identity of CareerMentor.
+
+The Passport must work for:
+
+- College students.
+- Fresh graduates.
+- Experienced professionals.
+- Career switchers.
+- Freelancers.
+- Interns.
+- Independent developers.
+- Researchers and other professionals.
+
+It should not look like a traditional resume or a collection of certificates.
+
+It should communicate a person's demonstrated capabilities through structured evidence.
+
+## 3.1 Passport identity
+
+Every registered individual receives:
+
+- A unique CareerMentor Passport ID.
+- A customizable professional profile URL.
+- A QR code for sharing and verification.
+- A downloadable professional Passport.
+- Privacy and visibility controls.
+- A version and update history.
+- A mechanism to revoke or expire shared access.
+
+Example URL concept:
+
+`careermentor.com/passport/unique-id`
+
+The public profile should not expose private personal information by default.
+
+## 3.2 Passport sections
+
+Design the Passport with these sections:
+
+### A. Professional Identity
+- Name and professional headline.
+- Current career stage.
+- Education and relevant qualifications.
+- Target roles and domains.
+- Professional summary.
+- Portfolio, GitHub and LinkedIn links.
+- Work experience and internships.
+- Career interests and availability, where the user chooses to disclose them.
+
+### B. Skills Intelligence
+
+Organize skills into categories:
+
+- Programming languages.
+- Frameworks and tools.
+- Technical fundamentals.
+- Data and AI capabilities.
+- Communication.
+- Problem-solving.
+- Leadership and collaboration.
+- Domain-specific expertise.
+
+Each skill must have a clear status:
+
+1. Claimed — entered by the candidate.
+2. Assessed — tested through a CareerMentor assessment.
+3. Evidence-supported — backed by a project, submission or other evidence.
+4. Independently verified — confirmed through an approved independent source or assessor.
+5. Expired or needs reassessment — evidence is outdated or no longer sufficient.
+
+Never convert a claimed skill into a verified skill automatically.
+
+### C. Assessment Evidence
+
+For each assessed skill, show:
+
+- Assessment name.
+- Competency tested.
+- Assessment date.
+- Assessment version.
+- Difficulty level.
+- Rubric and scoring methodology.
+- Score or performance band.
+- Evidence supporting the result.
+- Assessor or verification method.
+- Validity period or reassessment guidance.
+- Dispute or appeal status.
+
+Where possible, allow employers to inspect relevant evidence rather than only viewing a score.
+
+### D. Project Verification
+
+Connect GitHub and portfolio links with user authorization.
+
+Evaluate:
+
+- Repository ownership or contribution evidence.
+- Commit history.
+- Contribution patterns.
+- Technologies used.
+- Project documentation.
+- Architecture.
+- Code quality.
+- Tests.
+- Security practices.
+- Deployment evidence.
+- Actual individual contribution.
+
+Do not confuse a fork, repository ownership or commit count with proof of competence.
+
+Include a Project Defence Assessment in which candidates explain their own work and defend technical decisions.
+
+### E. Interview Performance
+
+Include:
+
+- Technical interview results.
+- Coding interview results.
+- System design assessments.
+- Behavioral interview assessments.
+- Communication development.
+- Explanation quality.
+- Improvement across attempts.
+- Evidence-linked feedback.
+
+Allow users to control which interview reports are visible to employers.
+
+### F. Communication and Professional Skills
+
+Assess observable behaviors through transparent rubrics:
+
+- Clarity of explanation.
+- Structure of responses.
+- Relevance.
+- Listening and response quality.
+- Speech pace.
+- Excessive filler words.
+- Ability to explain technical concepts.
+- Behavioral examples.
+
+Do not infer honesty, intelligence, personality or employability from facial appearance, accent, disability, emotion or other unreliable proxies.
+
+### G. Career Development Timeline
+
+Build a chronological record of:
+
+- Skills acquired.
+- Assessments completed.
+- Projects developed.
+- Internships.
+- Work experience.
+- Learning milestones.
+- Certifications.
+- Interview attempts.
+- Improvements.
+- Verified achievements.
+
+Show growth over time rather than presenting a single permanent score.
+
+### H. Employability Readiness
+
+Provide role-specific readiness assessments.
+
+For example:
+
+- Junior Python Developer.
+- Frontend Developer.
+- Data Analyst.
+- Machine Learning Engineer.
+- Backend Developer.
+- Full-Stack Developer.
+
+Readiness must be explained through competency evidence and role-specific requirements.
+
+Do not create one universal employability score that pretends to measure every career.
+
+Show:
+
+- Strengths.
+- Missing competencies.
+- Evidence gaps.
+- Assessment confidence.
+- Suggested next steps.
+- Areas that require human review.
+
+## 3.3 Passport trust architecture
+
+Design a trust model that makes the Passport credible to employers.
+
+Include:
+
+- Evidence provenance.
+- Assessment versioning.
+- Timestamped records.
+- Tamper-evident event history.
+- Verification source.
+- Issuer identity.
+- Consent records.
+- Revocation and expiry.
+- Audit trails.
+- Candidate correction and appeal workflows.
+
+Evaluate signed credentials and standards such as W3C Verifiable Credentials and Open Badges where appropriate.
+
+Do not introduce blockchain simply for marketing. Use cryptographic signing, secure storage and established standards when they solve a real trust problem.
+
+Make it clear that a CareerMentor assessment is not the same as an independent employer or university verification.
+
+---
+
+# 4. EMPLOYER AND RECRUITER ECOSYSTEM
+
+The Passport must eventually be useful in real hiring decisions.
+
+Build an employer-facing platform where companies can evaluate candidates with permission.
+
+## Employer features
+
+- Company registration and verification.
+- Recruiter and hiring-manager accounts.
+- Job and role creation.
+- Competency requirements for each role.
+- Candidate discovery through authorized profiles.
+- Passport search and filtering.
+- Skill and evidence comparison.
+- Candidate shortlist management.
+- Assessment invitation workflow.
+- Candidate consent and access management.
+- Interview scheduling integration.
+- Hiring pipeline management.
+- Recruiter notes with appropriate access controls.
+- Audit logs for Passport access.
+- Exportable candidate evaluation reports.
+
+## Evidence-based candidate matching
+
+Build a role-to-candidate matching engine.
+
+It should compare:
+
+- Required skills.
+- Assessed skills.
+- Relevant project evidence.
+- Coding performance.
+- Technical fundamentals.
+- Experience.
+- Communication requirements.
+- Assessment recency.
+- Missing evidence.
+
+Show exactly why a candidate matches or does not match.
+
+Do not silently reject candidates based on opaque AI rankings.
+
+Allow employers to configure their own job requirements and weightings.
+
+Support human review and candidate appeals.
+
+## Candidate-controlled access
+
+Candidates must be able to:
+
+- Share a Passport with a recruiter.
+- Share selected sections only.
+- Generate time-limited access links.
+- Revoke access.
+- See who accessed their Passport.
+- Correct inaccurate information.
+- Challenge disputed assessment results.
+
+Never expose private student or employee data to an institution or employer without appropriate authorization.
+
+---
+
+# 5. COLLEGE AND UNIVERSITY ECOSYSTEM
+
+CareerMentor must support a college-first launch while remaining capable of serving multiple institutions.
+
+Build a professional institutional workspace.
+
+## College dashboard
+
+Include:
+
+- Student onboarding.
+- Student Passport completion.
+- Department and batch management.
+- Skill distribution.
+- Role-wise readiness.
+- Assessment participation.
+- Resume readiness.
+- Project evidence.
+- Interview performance trends.
+- Skill-gap heatmaps.
+- Improvement over time.
+- Placement preparation activity.
+- Mentor allocation.
+- Student intervention recommendations.
+- Placement outcomes, where valid data is available.
+
+## Placement officer workspace
+
+Allow placement officers to:
+
+- Create placement preparation programs.
+- Assign role-specific learning paths.
+- Organize mock interviews.
+- Schedule assessments.
+- Track student progress.
+- Identify students requiring support.
+- View cohort-level analytics.
+- Generate reports.
+- Invite verified recruiters.
+- Share student profiles only with appropriate consent.
+
+## Institutional trust
+
+Support:
+
+- Verified institution identity.
+- Role-based access control.
+- Multi-tenant data isolation.
+- Department-level permissions.
+- Student consent.
+- Data retention policies.
+- Audit logs.
+- Secure CSV and report exports.
+
+Institutional dashboards must not turn into public student ranking systems or expose sensitive individual information.
+
+---
+
+# 6. NEW DIFFERENTIATING INTELLIGENCE MODULES
+
+Investigate and develop these capabilities where they add measurable value.
+
+## 6.1 Adaptive Career Intelligence Engine
+
+Create an engine that learns from a candidate's assessment history.
+
+It should:
+
+- Identify demonstrated strengths.
+- Detect persistent weaknesses.
+- Identify missing evidence.
+- Generate targeted learning activities.
+- Select appropriate assessment difficulty.
+- Avoid repeatedly testing already-proven competencies without a reason.
+- Reassess skills after practice.
+- Explain why a particular activity is recommended.
+
+Build a feedback loop:
+
+Assess → Identify Gap → Practice → Reassess → Update Passport.
+
+## 6.2 Project Defence Simulator
+
+A candidate connects a GitHub repository or uploads authorized project materials.
+
+The system:
+
+- Analyzes project structure.
+- Identifies major components.
+- Understands documented architecture.
+- Reviews tests and implementation evidence.
+- Generates project-specific technical questions.
+- Asks why particular technologies were selected.
+- Tests understanding of trade-offs.
+- Explores failure handling, scalability and security.
+- Evaluates whether the candidate can explain their own work.
+
+The result should contribute to the Passport as a project-specific assessment.
+
+Do not claim that repository analysis proves authorship or individual contribution. Clearly separate repository evidence from candidate demonstration.
+
+## 6.3 Interview Replay and Improvement Lab
+
+Build a professional interview review environment.
+
+Features:
+
+- Session recording with explicit consent.
+- Transcript with timestamps.
+- Question-by-question review.
+- Rubric-based evaluation.
+- Weak-answer identification.
+- Evidence-backed recommendations.
+- Replay of important moments.
+- Comparison between attempts.
+- Improvement tracking.
+- Optional speech delivery analysis.
+
+Never use unreliable facial or emotion analysis to make hiring decisions.
+
+## 6.4 Realistic Hiring Simulation
+
+Create role-based simulations using public job descriptions and transparent competency frameworks.
+
+Possible scenarios:
+
+- Technical screening.
+- Coding assessments.
+- System design.
+- Behavioral interviews.
+- Project defence.
+- Communication rounds.
+- Practical work simulations.
+
+Clearly label generated simulations as practice assessments, not actual company hiring tests or proprietary interview questions.
+
+## 6.5 Career Opportunity Intelligence
+
+Explore integrations that help users discover:
+
+- Internships.
+- Entry-level jobs.
+- Graduate programs.
+- Relevant projects.
+- Competitions and hackathons.
+- Learning opportunities.
+- Role-specific preparation resources.
+
+Match opportunities to Passport evidence and explain missing requirements.
+
+Use authorized data sources and respect their API and usage terms.
+
+## 6.6 Career Progression Intelligence
+
+For employed professionals, expand the Passport beyond college placement.
+
+Support:
+
+- Experience verification.
+- Professional projects.
+- New competencies.
+- Leadership and collaboration evidence.
+- Career transitions.
+- Promotion readiness.
+- Reskilling recommendations.
+- Longitudinal professional growth.
+
+The Passport must remain useful after a person gets their first job.
+
+---
+
+# 7. MODERN USER EXPERIENCE
+
+Create a premium, trustworthy, modern experience.
+
+The design should communicate:
+
+- Professional credibility.
+- Clarity.
+- Progress.
+- Trust.
+- Intelligence.
+- Simplicity.
+
+Avoid a cluttered dashboard containing dozens of unrelated cards.
+
+## Individual experience
+
+Build a clear workspace around:
+
+1. My Passport.
+2. Career goals.
+3. Skills and evidence.
+4. Assessments.
+5. Projects.
+6. Interview preparation.
+7. Learning and improvement.
+8. Career opportunities.
+9. Progress history.
+10. Privacy and sharing.
+
+The Passport should be the user's central professional identity.
+
+## Employer experience
+
+Build a separate, clean recruitment workspace.
+
+Employers should quickly understand:
+
+- Candidate capabilities.
+- Evidence quality.
+- Assessment limitations.
+- Role match.
+- Missing competencies.
+- Candidate availability, if shared.
+
+## College experience
+
+Focus on:
+
+- Cohort visibility.
+- Student improvement.
+- Intervention.
+- Placement preparation.
+- Outcome tracking.
+
+Make the platform responsive, accessible and usable on mobile, tablet and desktop.
+
+Use consistent design tokens, typography, spacing, charts, loading states, empty states and error handling.
+
+---
+
+# 8. AI AND ASSESSMENT QUALITY
+
+CareerMentor's credibility depends on the quality of its assessments.
+
+Do not use an LLM as the sole authority for high-impact assessments.
+
+Use structured rubrics, deterministic checks, test cases, evidence extraction and human review where appropriate.
+
+For each assessment, record:
+
+- Assessment objective.
+- Competency definition.
+- Rubric.
+- Question or task version.
+- Model/provider version where relevant.
+- Inputs and evidence.
+- Scoring method.
+- Result.
+- Confidence or uncertainty.
+- Known limitations.
+
+Evaluate scoring consistency and reliability.
+
+Create benchmark datasets with appropriate permissions and remove personally identifying information where possible.
+
+Test for:
+
+- Different wording.
+- Different accents and communication styles.
+- Accessibility requirements.
+- False positives.
+- False negatives.
+- Prompt injection.
+- Hallucinated evidence.
+- Inconsistent scoring.
+- Model outages.
+- Provider changes.
+
+Allow candidates to request reassessment or dispute a result.
+
+Never claim an assessment is scientifically validated without appropriate validation evidence.
+
+---
+
+# 9. SECURITY, PRIVACY AND RESPONSIBLE AI
+
+Treat student and professional data as sensitive.
+
+Review and improve:
+
+- Authentication.
+- Authorization.
+- Session security.
+- Password handling.
+- Rate limiting.
+- Input validation.
+- File upload validation.
+- Secure document storage.
+- SQL injection prevention.
+- XSS and CSRF protection.
+- Tenant isolation.
+- WebSocket authorization.
+- Coding sandbox isolation.
+- Secrets management.
+- API key protection.
+- Audit logs.
+- Backups and recovery.
+- Data deletion.
+- Data export.
+- Retention and consent.
+
+Implement privacy by design.
+
+Important principles:
+
+- Candidate controls Passport sharing.
+- Employers see only authorized information.
+- Institutions see only information they are entitled to access.
+- Private mentor notes remain private.
+- Data deletion works across relevant records and storage systems.
+- AI providers receive only the minimum necessary data.
+- Users understand when AI is involved.
+- Users can challenge inaccurate records.
+- Do not use candidate data to train models without valid consent and appropriate safeguards.
+
+Review applicable Indian data protection requirements, including the Digital Personal Data Protection framework, and assess obligations for other markets before expansion. Do not claim legal compliance merely because a consent checkbox exists.
+
+---
+
+# 10. TECHNICAL ARCHITECTURE AND SCALABILITY
+
+First understand the existing stack. Preserve it where practical.
+
+Do not introduce unnecessary technologies simply because they are popular.
+
+Evaluate:
+
+- Modular monolith versus service separation.
+- Database structure.
+- Multi-tenancy.
+- Background jobs.
+- File storage.
+- AI orchestration.
+- Caching.
+- Search.
+- Event history.
+- Analytics pipelines.
+- Observability.
+- Deployment and recovery.
+
+Design clear modules with well-defined boundaries.
+
+Potential domain modules:
+
+- Identity and Access.
+- Passport and Evidence.
+- Skills and Competencies.
+- Assessment Engine.
+- Resume Intelligence.
+- Interview Intelligence.
+- Learning and Roadmaps.
+- Project Verification.
+- Employer Recruitment.
+- Institution Management.
+- Notifications.
+- Analytics and Reporting.
+- Billing and Subscription.
+
+Do not split these into microservices unless there is a demonstrated need.
+
+Use database migrations, stable APIs, schema validation, transactions and appropriate indexing.
+
+Keep AI provider calls server-side. Implement timeouts, retries, quotas, fallbacks, cost tracking and observability.
+
+For code execution, use secure isolation, strict resource limits, network restrictions and execution timeouts. Never treat a browser Web Worker as a security boundary for untrusted server-side code.
+
+---
+
+# 11. BUSINESS MODEL AND MONETIZATION
+
+Design the product for sustainable growth without damaging trust.
+
+Investigate these possible models:
+
+### Individual
+- Free Passport.
+- Premium assessments.
+- Advanced interview practice.
+- Career intelligence subscription.
+- Portfolio and evidence tools.
+
+### Colleges
+- Per-student institutional subscription.
+- Annual college license.
+- Placement preparation packages.
+- Cohort analytics and mentor tools.
+
+### Employers
+- Recruiter subscriptions.
+- Candidate discovery.
+- Assessment invitations.
+- Hiring workflow tools.
+- Enterprise integrations.
+
+### Additional opportunities
+- Verified assessment partnerships.
+- Approved certification providers.
+- University and training partnerships.
+- API access for authorized integrations.
+
+Do not charge candidates merely to make their verified achievements visible to employers.
+
+Do not sell candidate data.
+
+Clearly distinguish free, paid and independently verified features.
+
+Research willingness to pay before implementing complex billing.
+
+---
+
+# 12. MEASURE PRODUCT SUCCESS
+
+Do not measure success by the number of features developed.
+
+Define measurable product metrics.
+
+### Individual metrics
+- Passport completion.
+- Evidence-backed skill coverage.
+- Assessment completion.
+- Learning-to-reassessment conversion.
+- Improvement over repeated assessments.
+- Weekly active users.
+- User retention.
+- Interview readiness improvement.
+
+### College metrics
+- Student activation.
+- Active students.
+- Assessment participation.
+- Skill-gap reduction.
+- Mentor engagement.
+- Placement preparation outcomes.
+- Institutional retention.
+
+### Employer metrics
+- Verified employer adoption.
+- Candidate Passport views.
+- Candidate consent rate.
+- Shortlist conversion.
+- Interview conversion.
+- Hiring outcomes.
+- Recruiter satisfaction.
+
+### Trust metrics
+- Assessment disputes.
+- Reassessment outcomes.
+- Incorrect evidence reports.
+- Verification failures.
+- Privacy incidents.
+- Unauthorized access attempts.
+- Scoring consistency.
+
+Do not claim that CareerMentor improves hiring outcomes until supported by actual pilot data.
+
+---
+
+# 13. IMPLEMENTATION ROADMAP
+
+Do not develop every feature at once.
+
+Build in deliberate phases.
+
+## Phase 0 — Existing Platform Audit
+
+- Inspect the repository.
+- Verify existing functionality.
+- Identify technical debt.
+- Reconcile tests and documentation.
+- Identify security risks.
+- Create architecture and product gap reports.
+
+Deliverable: a verified baseline and prioritized roadmap.
+
+## Phase 1 — Passport Foundation
+
+Build the first usable Verified Employability Passport.
+
+- Passport ID.
+- Professional profile.
+- Skills and competency framework.
+- Claimed, assessed, evidence-supported and independently verified statuses.
+- Evidence records.
+- Project records.
+- Assessment history.
+- Career timeline.
+- Shareable public profile.
+- QR code.
+- Consent and privacy controls.
+- Verification and revocation mechanisms.
+
+Deliverable: a real candidate can build and share a Passport containing meaningful evidence.
+
+## Phase 2 — Evidence and Assessment Engine
+
+- Structured skill assessments.
+- Rubric-based evaluation.
+- Coding assessments.
+- Project Defence Simulator.
+- Interview evidence integration.
+- Assessment versioning.
+- Evidence provenance.
+- Dispute and reassessment workflow.
+
+Deliverable: Passport records supported by actual assessment evidence.
+
+## Phase 3 — Adaptive Career Intelligence
+
+- Skill-gap engine.
+- Adaptive learning.
+- Targeted practice.
+- Reassessment.
+- Role-specific readiness.
+- Improvement tracking.
+
+Deliverable: a measurable cycle of assessment and improvement.
+
+## Phase 4 — College Pilot
+
+Start with one college.
+
+Support:
+
+- Institution onboarding.
+- Student onboarding.
+- Batch and department management.
+- Placement mentor workspace.
+- Student Passport completion.
+- Cohort analytics.
+- Assessment programs.
+- Consent-based reporting.
+
+Run a controlled pilot and collect feedback before scaling.
+
+## Phase 5 — Employer Platform
+
+- Verified company accounts.
+- Recruiter workspace.
+- Job requirements.
+- Consent-based Passport access.
+- Evidence-based candidate matching.
+- Shortlists.
+- Interview invitations.
+- Hiring pipeline.
+
+Deliverable: employers can evaluate candidates using authorized Passport evidence.
+
+## Phase 6 — Professional Career Platform
+
+Expand beyond students.
+
+- Work experience.
+- Professional projects.
+- Career transitions.
+- Reskilling.
+- Promotion readiness.
+- Longitudinal skills history.
+- Professional Passport sharing.
+
+## Phase 7 — Ecosystem Expansion
+
+Investigate:
+
+- University partnerships.
+- Employer integrations.
+- Learning-provider integrations.
+- Credential interoperability.
+- Public APIs.
+- Mobile applications.
+- International expansion.
+- Enterprise licensing.
+
+Only expand after the previous phases demonstrate reliability and actual demand.
+
+---
+
+# 14. REQUIRED ENGINEERING WORKFLOW
+
+Follow these rules throughout implementation.
+
+1. Inspect before changing.
+2. Do not assume existing documentation is accurate.
+3. Do not rewrite working features without a reason.
+4. Do not remove existing capabilities without approval.
+5. Do not generate mock functionality and label it production-ready.
+6. Do not hardcode fake assessments, users, employers or verification results.
+7. Do not expose API keys or secrets in frontend code.
+8. Do not make unverified claims about security or performance.
+9. Use database migrations for schema changes.
+10. Add tests for every important new workflow.
+11. Maintain existing tests and fix regressions.
+12. Use real API integrations where required.
+13. Include loading, empty, failure and retry states.
+14. Use realistic error messages.
+15. Maintain accessibility.
+16. Document environment variables and deployment requirements.
+17. Track AI cost and latency.
+18. Protect user data.
+19. Make changes in small, reviewable batches.
+20. Report exactly what was implemented and what remains incomplete.
+
+Before major architectural changes, explain the trade-offs and obtain approval.
+
+---
+
+# 15. REQUIRED DELIVERABLES
+
+Create and maintain these documents:
+
+- `PRODUCT_VISION.md`
+- `PRODUCT_GAP_ANALYSIS.md`
+- `TECHNICAL_ARCHITECTURE.md`
+- `PASSPORT_DATA_MODEL.md`
+- `PASSPORT_TRUST_AND_VERIFICATION.md`
+- `ASSESSMENT_FRAMEWORK.md`
+- `EMPLOYER_PLATFORM_SPEC.md`
+- `INSTITUTION_PLATFORM_SPEC.md`
+- `SECURITY_PRIVACY_AUDIT.md`
+- `AI_EVALUATION_FRAMEWORK.md`
+- `IMPLEMENTATION_ROADMAP.md`
+- `TESTING_AND_VALIDATION_REPORT.md`
+- `DEPLOYMENT_RUNBOOK.md`
+
+These documents must describe the actual implementation, not an imaginary future system. Mark planned, implemented, tested and production-validated capabilities separately.
+
+---
+
+# 16. FIRST TASK — DO NOT START CODING IMMEDIATELY
+
+Your first response must contain:
+
+1. Your understanding of CareerMentor's long-term vision.
+2. An audit of the current repository.
+3. Existing features that can be reused.
+4. Features that are incomplete or unreliable.
+5. Major architectural and security risks.
+6. A detailed gap analysis.
+7. The recommended Passport architecture.
+8. A proposed database model for Passport, evidence, assessments, verification and sharing.
+9. The minimum viable college pilot.
+10. A phased implementation roadmap.
+11. Estimated complexity and dependencies.
+12. Risks, assumptions and unresolved questions.
+
+Then recommend the first implementation batch.
+
+Do not implement all phases in one operation.
+
+After approval, implement one phase at a time. For each batch:
+
+- Explain the goal.
+- List the files to be modified or created.
+- Explain database changes.
+- Implement the feature.
+- Run type checks.
+- Run tests.
+- Run the production build.
+- Verify the actual user workflow.
+- Report failures honestly.
+- Update documentation.
+
+## FINAL PRODUCT PRINCIPLE
+
+CareerMentor must not become a platform that simply tells people they are employable.
+
+It must become a platform that helps people demonstrate their abilities, build credible evidence, improve continuously and share their professional identity with organizations.
+
+**The Verified Employability Passport is the heart of the product.**
+
+Every major module should contribute to one or more of these outcomes:
+
+- Build professional identity.
+- Demonstrate capability.
+- Establish trustworthy evidence.
+- Improve competency.
+- Connect talent with opportunities.
+
+Build for today's students, but design the foundations for tomorrow's workforce.
+
+Think globally. Execute carefully. Earn trust through evidence.

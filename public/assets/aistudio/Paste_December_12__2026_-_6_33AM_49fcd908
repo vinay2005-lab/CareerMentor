@@ -1,0 +1,1209 @@
+# CAREERMENTOR 3.0
+# PREMIUM SAAS REDESIGN + ADVANCED AI INTERVIEW INTELLIGENCE
+## MASTER IMPLEMENTATION INSTRUCTION
+
+### ROLE
+
+Act as a Principal Product Designer, Design Systems Architect, Senior Frontend Engineer, AI/ML Engineer, Computer Vision Engineer, Speech Intelligence Engineer, Backend Architect, Security Engineer and QA Lead.
+
+You are taking ownership of transforming my existing CareerMentor application into a premium, modern, production-grade AI career readiness and interview intelligence platform.
+
+This is an existing working project.
+
+Do not create a separate demo application.
+Do not generate static mockup pages.
+Do not replace functional backend logic with frontend simulations.
+Do not merely recommend design changes.
+Actually implement the redesign and functionality in the existing repository.
+
+The two most important objectives are:
+
+1. Completely modernize the entire user experience.
+2. Build a sophisticated, evidence-based AI interview intelligence system.
+
+Preserve all existing working functionality and the original 12-stage workflow.
+
+---
+
+# PART A — COMPLETE VISUAL AND PRODUCT REDESIGN
+
+## 1. DESIGN DIRECTION
+
+The current application looks like a traditional corporate webpage with rectangular borders, basic forms, conventional cards and excessive boxed layouts.
+
+This must change.
+
+Create a premium AI SaaS experience comparable in design quality to leading modern products such as Linear, Vercel, Stripe, Raycast and contemporary AI productivity applications.
+
+Use these products as design-quality references, not as templates to copy.
+
+The new experience should feel:
+
+- Modern.
+- Intelligent.
+- Minimal.
+- Premium.
+- Technologically advanced.
+- Professional.
+- Interactive.
+- Consistent.
+- Responsive.
+
+Do not make it look like:
+- A traditional college management portal.
+- A basic Bootstrap dashboard.
+- A conventional HTML form application.
+- A collection of bordered rectangular cards.
+- A generic AI-generated admin template.
+
+## 2. VISUAL DESIGN SYSTEM
+
+Establish a complete design system before redesigning individual pages.
+
+### Typography
+
+Use a modern typography system.
+
+Preferred font direction:
+- Inter.
+- Geist.
+- Manrope.
+- Plus Jakarta Sans.
+
+Use clear typographic hierarchy.
+
+Define:
+- Display typography.
+- Page headings.
+- Section headings.
+- Body text.
+- Secondary text.
+- Labels.
+- Metadata.
+- Monospaced technical information.
+
+Avoid using the same font size and weight everywhere.
+
+### Colors
+
+Create a refined design palette.
+
+Primary direction:
+- Deep forest green.
+- Dark charcoal.
+- Warm neutral backgrounds.
+- Subtle emerald accents.
+- Muted secondary text.
+- Carefully controlled gradients.
+
+Retain the existing theme-switching functionality.
+
+Support:
+- Forest Ledger.
+- Midnight Ink.
+- Slate Studio.
+- Editorial Ivory.
+
+Each theme must be professionally designed, not just a different background color.
+
+### UI COMPONENTS
+
+Build reusable components for:
+
+- Buttons.
+- Navigation.
+- Tabs.
+- Dropdowns.
+- Dialogs.
+- Drawers.
+- Tooltips.
+- Toast notifications.
+- Progress indicators.
+- Data tables.
+- Charts.
+- Forms.
+- File upload areas.
+- Assessment cards.
+- AI feedback panels.
+- Loading states.
+- Empty states.
+- Error states.
+
+Use:
+- Consistent spacing.
+- Appropriate corner radii.
+- Subtle shadows.
+- Restrained borders.
+- Clear hover states.
+- Smooth transitions.
+- Accessible focus indicators.
+
+Avoid excessive borders.
+
+Use visual grouping, whitespace, typography and background contrast instead.
+
+## 3. COMPLETE PLATFORM REDESIGN
+
+Redesign every existing route and stage.
+
+Do not redesign only the landing page.
+
+### Public landing page
+
+Create a premium product landing experience.
+
+Include:
+
+- Modern navigation.
+- Strong hero section.
+- Animated product visualization.
+- Clear product positioning.
+- 12-stage workflow visualization.
+- Platform capabilities.
+- Interview intelligence showcase.
+- Explainable scoring section.
+- Institutional capabilities.
+- Product screenshots.
+- Clear calls to action.
+- Professional footer.
+
+The hero section must communicate the product's value immediately.
+
+Suggested headline:
+
+"Know Your Skills. Prove Your Readiness. Master Every Interview."
+
+Suggested supporting text:
+
+"An intelligent career readiness platform that verifies your experience, develops your competencies and prepares you for real-world hiring assessments."
+
+Use purposeful animations, not excessive decorative effects.
+
+### Candidate dashboard
+
+Create a modern unified workspace.
+
+Display:
+
+- Overall readiness indicators.
+- Resume verification.
+- Demonstrated competencies.
+- Current skill gaps.
+- Career roadmap.
+- Upcoming activities.
+- Interview history.
+- Recent improvements.
+- AI recommendations.
+
+Separate resume quality, demonstrated competency and interview performance.
+
+Every metric must come from actual backend data.
+
+### 12-stage navigation
+
+Replace the traditional sidebar presentation with a modern stage-navigation experience.
+
+Provide:
+- Current stage indicator.
+- Overall progression.
+- Completed stages.
+- Locked stages.
+- Stage-specific requirements.
+- Completion explanations.
+- Next recommended action.
+
+Use progressive disclosure rather than displaying too much information at once.
+
+The 12-stage workflow must remain intact.
+
+### Profile and target application
+
+Transform S2 into a premium guided configuration experience.
+
+Use:
+- Intelligent form sections.
+- Clear field descriptions.
+- Inline validation.
+- Role selection cards.
+- Searchable company fields.
+- Job-description import.
+- Role requirement preview.
+- Contextual recommendations.
+
+Do not place the entire application form into one huge rectangular panel.
+
+### Resume workspace
+
+Build a professional resume intelligence workspace.
+
+Include:
+- Drag-and-drop upload.
+- Parsing status.
+- Resume preview.
+- Evidence highlighting.
+- Skill extraction.
+- Missing competency indicators.
+- Scoring breakdown.
+- Evidence-based recommendations.
+- Version history.
+
+Use a document-centric interface.
+
+### Skill intelligence workspace
+
+Build an interactive competency map.
+
+Display:
+- Verified competencies.
+- Self-reported skills.
+- Assessed skills.
+- Missing evidence.
+- Learning mastery.
+- Skill-gap trends.
+
+Use meaningful visualizations instead of decorative charts.
+
+### Learning workspace
+
+Build a modern learning experience.
+
+Include:
+- Personalized learning paths.
+- Topic cards.
+- Interactive lessons.
+- Quizzes.
+- Coding exercises.
+- Progress tracking.
+- Mastery indicators.
+
+### Placement workspace
+
+Redesign the placement officer interface as an enterprise analytics application.
+
+Include:
+- Cohort performance.
+- Student readiness.
+- Department comparisons.
+- Skill-gap analysis.
+- Mentor activity.
+- Placement pipeline.
+- Reports and exports.
+
+Maintain strict institutional access controls.
+
+---
+
+# PART B — ADVANCED AI INTERVIEW INTELLIGENCE ENGINE
+
+## 4. BUILD A NEW INTERVIEW INTELLIGENCE ARCHITECTURE
+
+The current interview module should evolve into an advanced interview studio.
+
+Create a dedicated architecture consisting of:
+
+1. Interview Session Manager.
+2. Speech Intelligence Engine.
+3. Answer Intelligence Engine.
+4. Communication Analysis Engine.
+5. Visual Coaching Engine.
+6. Coding Assessment Engine.
+7. Interview Integrity Monitor.
+8. Behavioral Competency Evaluator.
+9. Evidence Aggregation Engine.
+10. Interview Report Generator.
+
+All engines must produce structured results.
+
+The backend must combine results using versioned, transparent evaluation rules.
+
+Do not allow an LLM to invent observations or independently assign unsupported scores.
+
+## 5. INTERVIEW STUDIO – NEW USER EXPERIENCE
+
+Redesign the S9 interview experience completely.
+
+The interface should resemble a professional remote technical interview environment.
+
+Recommended layout:
+
+LEFT / MAIN AREA:
+- AI interviewer.
+- Current interview question.
+- Candidate response transcript.
+- Interview progress.
+- Round information.
+- Coding workspace when required.
+
+RIGHT INTELLIGENCE PANEL:
+- Live speech metrics.
+- Communication indicators.
+- Answer completeness.
+- Technical assessment.
+- Camera framing feedback.
+- Connection status.
+
+BOTTOM CONTROL AREA:
+- Microphone controls.
+- Camera controls.
+- Start and stop recording.
+- Pause interview.
+- Repeat question.
+- Submit answer.
+- End session.
+
+Include:
+- Full-screen interview mode.
+- Clear microphone/camera permission indicators.
+- Real-time transcript.
+- Session timer.
+- Network status.
+- Accessibility controls.
+- Graceful fallback to text mode.
+
+The interface must not feel like a video-call clone or an ordinary form.
+
+Use subtle animations and live visual indicators.
+
+Do not overwhelm candidates with constant distracting alerts.
+
+Support two modes:
+
+A. PRACTICE MODE
+
+Candidates can see coaching feedback during and after answers.
+
+B. FORMAL ASSESSMENT MODE
+
+Candidates receive the interview experience without intrusive real-time coaching that would invalidate the assessment.
+
+Feedback is generated after the relevant assessment segment.
+
+---
+
+# 6. SPEECH INTELLIGENCE ENGINE
+
+Implement real-time speech analysis.
+
+Analyze:
+
+### Speaking pace
+
+Measure:
+- Words per minute.
+- Speaking duration.
+- Excessively fast responses.
+- Excessively slow responses.
+- Pace consistency.
+
+### Filler words
+
+Detect:
+- Um.
+- Uh.
+- Like.
+- Basically.
+- Actually.
+- You know.
+- Repeated unnecessary phrases.
+
+Calculate filler frequency relative to spoken words.
+
+### Pauses
+
+Measure:
+- Initial response delay.
+- Mid-answer pauses.
+- Long pauses.
+- Unusually frequent interruptions.
+- Sentence completion patterns.
+
+Do not automatically classify pauses as poor performance.
+
+A pause may indicate thoughtful reasoning.
+
+### Verbal clarity
+
+Analyze:
+- Repeated phrases.
+- Incomplete sentences.
+- Unclear explanations.
+- Excessive repetition.
+- Answer organization.
+
+### Voice delivery
+
+Provide cautious coaching indicators for:
+- Volume consistency.
+- Speech intelligibility.
+- Speaking pace.
+- Delivery variation.
+- Excessive monotony.
+
+Do not infer personality, honesty or psychological confidence from voice characteristics.
+
+Do not penalize candidates for accents, speech disabilities or natural speech differences.
+
+Provide an accessible text-based alternative.
+
+---
+
+# 7. ANSWER INTELLIGENCE ENGINE
+
+Analyze what the candidate actually says.
+
+This is more important than simply measuring speaking behavior.
+
+For every interview question, evaluate:
+
+1. Relevance to the question.
+2. Technical correctness.
+3. Depth of explanation.
+4. Practical understanding.
+5. Reasoning quality.
+6. Specificity.
+7. Evidence and examples.
+8. Answer completeness.
+9. Communication structure.
+
+For behavioral questions, implement STAR-based analysis:
+
+S – Situation.
+T – Task.
+A – Action.
+R – Result.
+
+Identify:
+- Missing STAR components.
+- Unclear responsibilities.
+- Unsupported claims.
+- Missing outcomes.
+- Weak examples.
+
+For technical questions, evaluate:
+
+- Conceptual correctness.
+- Technical depth.
+- Problem-solving approach.
+- Trade-off understanding.
+- Edge-case awareness.
+- Practical application.
+
+For system-design questions, evaluate:
+
+- Requirements clarification.
+- Architecture selection.
+- Scalability reasoning.
+- Database design.
+- API design.
+- Failure handling.
+- Security.
+- Trade-offs.
+
+Every evaluation must contain transcript references or answer excerpts supporting its conclusions.
+
+Never generate feedback that is not grounded in the actual response.
+
+---
+
+# 8. COMMUNICATION AND SOFT-SKILL ANALYSIS
+
+Create a separate communication intelligence module.
+
+Assess observable communication competencies:
+
+### Communication clarity
+- Clear explanation.
+- Organized answers.
+- Concise responses.
+- Logical sequencing.
+
+### Structured thinking
+- Problem decomposition.
+- Step-by-step reasoning.
+- Ability to explain assumptions.
+- Recognition of trade-offs.
+
+### Professional communication
+- Appropriate professional language.
+- Respectful responses.
+- Ability to clarify misunderstandings.
+- Ability to ask relevant questions.
+
+### Ownership and accountability
+- Clear explanation of personal contributions.
+- Distinguishing individual work from team work.
+- Describing decisions and responsibilities.
+- Explaining mistakes and lessons learned.
+
+### Adaptability
+- Response to follow-up questions.
+- Handling changing requirements.
+- Incorporating new constraints.
+- Revising an incorrect answer.
+
+### Collaboration
+- Explanation of team decisions.
+- Conflict-resolution examples.
+- Knowledge-sharing.
+- Stakeholder communication.
+
+Do not infer these traits from facial appearance.
+
+Only assess demonstrated evidence from answers and practical exercises.
+
+For each competency provide:
+
+- Observed evidence.
+- Strengths.
+- Improvement areas.
+- Confidence in the evaluation.
+- Suggested practice.
+
+---
+
+# 9. VISUAL COACHING ENGINE
+
+Implement optional real-time browser-based visual coaching.
+
+The purpose is to help candidates improve their interview setup and presentation.
+
+Process camera frames locally whenever possible.
+
+Do not upload continuous video to the backend.
+
+Analyze the following observable properties:
+
+### Camera framing
+
+- Is the face within the camera frame?
+- Is the candidate positioned appropriately?
+- Is the camera angle reasonable?
+- Is the camera too close or too far?
+
+### Lighting
+
+- Is the scene sufficiently illuminated?
+- Is the face visibly underexposed?
+- Is strong backlighting affecting visibility?
+
+### Screen-facing behavior
+
+Estimate whether the candidate's face is generally oriented toward the screen.
+
+Provide cautious feedback such as:
+
+"Your face orientation frequently changed during the answer. Check your camera placement and screen position."
+
+Do not claim to know exactly where the candidate is looking.
+
+Do not treat looking away as dishonesty or cheating.
+
+### Posture and framing
+
+Provide optional guidance on:
+- Stable camera position.
+- Appropriate headroom.
+- Consistent positioning.
+- Visible framing.
+
+Do not use posture as a proxy for competence or personality.
+
+### Privacy requirements
+
+- Obtain explicit camera consent.
+- Clearly indicate when camera processing is active.
+- Process frames locally.
+- Avoid storing raw video.
+- Avoid facial recognition.
+- Avoid facial embeddings.
+- Avoid emotion recognition.
+- Avoid identity inference.
+
+Do not create a hidden monitoring system.
+
+---
+
+# 10. EMOTION AND CONFIDENCE: SAFE EVIDENCE-BASED ALTERNATIVE
+
+Do not implement facial-emotion recognition or claim to detect internal psychological states from facial expressions.
+
+Do not claim that a camera can reliably determine whether someone is nervous, confident, dishonest, happy or stressed.
+
+Instead, create a module named:
+
+OBSERVABLE PRESENTATION COACHING.
+
+It should provide feedback using measurable presentation indicators:
+
+- Speech pace.
+- Excessive filler frequency.
+- Answer organization.
+- Response clarity.
+- Speech intelligibility.
+- Answer completeness.
+- Camera framing.
+- Screen-facing consistency.
+- Unnecessary repetition.
+
+Example:
+
+Instead of:
+
+"You look nervous."
+
+Show:
+
+"Your speaking pace increased considerably during the final portion of this answer. Consider slowing down and organizing your explanation."
+
+Instead of:
+
+"You are not confident."
+
+Show:
+
+"Your response included several unsupported statements. Strengthen your explanation with a specific technical example."
+
+These are actionable and evidence-based.
+
+---
+
+# 11. INTERVIEW INTEGRITY MONITOR
+
+Build a transparent interview integrity module.
+
+Its purpose is to identify observable technical events that may require review, not to automatically accuse candidates of cheating.
+
+Possible signals:
+
+### Browser activity
+
+- Interview tab visibility changes.
+- Window focus loss.
+- Unexpected page navigation.
+- Repeated fullscreen exits where fullscreen was explicitly required.
+- Copy and paste events inside the assessment environment, when relevant.
+
+### Assessment activity
+
+- Unexpected code submission patterns.
+- Repeated identical submissions.
+- Test execution anomalies.
+- Question navigation events.
+- Suspiciously unusual timing patterns.
+
+### Session integrity
+
+- Session token changes.
+- Unexpected reconnections.
+- Multiple simultaneous session attempts.
+- Unauthorized access attempts.
+
+### Important limitations
+
+These events are not proof of cheating.
+
+Tab changes can occur because of notifications, accessibility tools or legitimate work.
+
+Do not covertly monitor other applications.
+
+Do not record the candidate's surroundings to identify external assistance.
+
+Do not use facial expressions, eye movements or gaze direction as cheating indicators.
+
+Do not assign an automatic cheating score.
+
+Instead:
+
+1. Record relevant events.
+2. Timestamp them.
+3. Associate them with the interview session.
+4. Explain why the event was recorded.
+5. Allow the candidate to provide context.
+6. Permit authorized human review.
+7. Retain only necessary records.
+8. Apply documented retention policies.
+
+In practice mode, integrity monitoring must be optional.
+
+In formal assessment mode, disclose monitoring requirements before the session begins.
+
+---
+
+# 12. LIVE INTERVIEW INTELLIGENCE DASHBOARD
+
+Create a real-time metrics panel.
+
+Example:
+
+SPEECH INTELLIGENCE
+- Speaking pace: 142 WPM.
+- Filler frequency: 2.1%.
+- Average response delay: 3.2 seconds.
+- Speech clarity: Assessment pending.
+
+ANSWER QUALITY
+- Relevance: Strong.
+- Technical correctness: Assessment pending.
+- Explanation depth: Moderate.
+- Evidence quality: Strong.
+
+PRESENTATION COACHING
+- Camera framing: Good.
+- Lighting: Good.
+- Screen-facing consistency: Needs improvement.
+
+INTERVIEW INTEGRITY
+- Session: Active.
+- Browser focus events: 1.
+- Technical interruptions: 0.
+- Human review: Not required.
+
+All example values above are illustrative.
+
+The actual dashboard must display only measurements generated by the current session.
+
+Use clear labels and confidence indicators.
+
+Do not display misleading real-time AI certainty.
+
+---
+
+# 13. FIVE-ROUND INTERVIEW INTELLIGENCE
+
+Connect the new intelligence system to all existing rounds.
+
+R1 – Recruiter and Engineering Screen
+
+Evaluate:
+- Introduction.
+- Resume understanding.
+- Career motivation.
+- Communication.
+- Role alignment.
+
+R2 – Technical Round 1
+
+Evaluate:
+- Fundamentals.
+- Programming knowledge.
+- Resume project depth.
+- Technical explanations.
+
+R3 – Technical Round 2 / System Design
+
+Evaluate:
+- Problem-solving.
+- Architecture.
+- Trade-offs.
+- Practical reasoning.
+- Coding performance.
+
+R4 – HR and Behavioral
+
+Evaluate:
+- Ownership.
+- Conflict resolution.
+- Collaboration.
+- Adaptability.
+- Structured behavioral responses.
+
+R5 – Candidate Questions and Wrap-Up
+
+Evaluate:
+- Quality of candidate questions.
+- Role understanding.
+- Professional engagement.
+- Ability to reflect.
+
+Do not force the same scoring rubric on every round.
+
+Create configurable round-specific evaluation criteria.
+
+---
+
+# 14. ADVANCED POST-INTERVIEW INTELLIGENCE REPORT
+
+Redesign S10 into a detailed interview intelligence report.
+
+Include:
+
+A. OVERALL SUMMARY
+
+- Interview completion.
+- Round-wise performance.
+- Technical assessment.
+- Communication assessment.
+- Answer quality.
+- Coding performance.
+
+B. SPEECH ANALYSIS
+
+- Speaking pace.
+- Filler frequency.
+- Pause distribution.
+- Clarity observations.
+- Repetition patterns.
+
+C. BEHAVIORAL ANALYSIS
+
+- STAR completeness.
+- Ownership evidence.
+- Collaboration examples.
+- Adaptability evidence.
+- Communication structure.
+
+D. TECHNICAL ANALYSIS
+
+- Correct answers.
+- Incorrect answers.
+- Missing concepts.
+- Coding test results.
+- Complexity analysis.
+- System-design gaps.
+
+E. PRESENTATION COACHING
+
+- Camera framing.
+- Lighting.
+- Screen-facing consistency.
+- Optional delivery recommendations.
+
+F. INTERVIEW INTEGRITY
+
+- Relevant recorded technical events.
+- Event explanations.
+- Candidate context.
+- Review status.
+
+G. PERSONALIZED IMPROVEMENT PLAN
+
+For every improvement:
+
+- Explain the issue.
+- Show the supporting answer evidence.
+- Provide a better approach.
+- Recommend an exercise.
+- Connect the task to the skill-gap engine.
+
+Use charts only when actual historical data exists.
+
+Never fabricate scores or comparisons.
+
+---
+
+# 15. CONNECT INTERVIEW INTELLIGENCE TO THE ENTIRE PLATFORM
+
+The interview engine must not work independently.
+
+Connect it to:
+
+S4 – Resume scoring.
+S6 – Skill gap analysis.
+S7 – Learning sprints.
+S9 – Interview simulation.
+S10 – Interview reports.
+S11 – Improvement plans.
+S12 – Progress tracking.
+
+Example:
+
+A candidate performs poorly in explaining database indexing.
+
+The system should:
+
+1. Identify the exact question.
+2. Extract the relevant response.
+3. Explain the conceptual mistake.
+4. Update the appropriate demonstrated competency.
+5. Recommend a database indexing lesson.
+6. Generate a related practice exercise.
+7. Add the activity to the career roadmap.
+8. Reassess the candidate later.
+
+This is the central feedback loop.
+
+---
+
+# PART C — PRODUCTION IMPLEMENTATION
+
+## 16. TECHNICAL ARCHITECTURE
+
+Inspect the existing repository and retain its current framework wherever practical.
+
+Build the interview intelligence architecture with modular services:
+
+- speech-analysis service.
+- transcript-analysis service.
+- behavioral-evaluation service.
+- visual-coaching service.
+- integrity-event service.
+- interview-report service.
+
+Use WebSockets or an appropriate real-time transport for live session updates.
+
+Use asynchronous processing for computationally expensive operations.
+
+Use typed schemas for all AI responses.
+
+Implement retries, timeouts, provider fallbacks and graceful degradation.
+
+Keep raw camera frames on-device wherever possible.
+
+Do not introduce unnecessary microservices.
+
+## 17. DATA MODEL
+
+Inspect the existing database before modifying it.
+
+Extend existing entities rather than creating duplicates.
+
+Potential logical entities:
+
+- interview_sessions.
+- interview_rounds.
+- interview_questions.
+- interview_answers.
+- transcript_segments.
+- speech_metrics.
+- answer_evaluations.
+- competency_evidence.
+- presentation_observations.
+- integrity_events.
+- interview_reports.
+- coaching_recommendations.
+- consent_records.
+
+Every observation should contain:
+
+- Session identifier.
+- Relevant question or answer reference.
+- Timestamp.
+- Measurement or observation.
+- Evidence source.
+- Confidence or quality indicator.
+- Model/rubric version where applicable.
+
+Store only necessary data.
+
+## 18. PRIVACY AND SECURITY
+
+Implement:
+
+- Explicit camera and microphone consent.
+- Separate consent for any optional data collection.
+- Clear recording indicators.
+- Secure session handling.
+- Data minimization.
+- Configurable retention.
+- User access to relevant records.
+- Account deletion.
+- Secure API authorization.
+- Institution-level data isolation.
+- Audit logging.
+
+Never store raw video or audio by default.
+
+If transcription requires audio processing, process it through the explicitly consented pipeline and document the provider and retention behavior.
+
+Do not send hidden monitoring information to external AI providers.
+
+## 19. PERFORMANCE
+
+Optimize the interview studio.
+
+Requirements:
+
+- Responsive rendering.
+- Efficient camera processing.
+- Adaptive frame sampling.
+- WebSocket reconnection.
+- Audio buffering.
+- Graceful network degradation.
+- Background processing.
+- Memory cleanup.
+- Resource limits.
+
+Do not allow visual coaching to interfere with microphone quality or interview performance.
+
+Define measurable performance targets and verify them through tests.
+
+## 20. ACCESSIBILITY
+
+Support:
+
+- Keyboard navigation.
+- Screen readers.
+- Captions.
+- Text interview mode.
+- Adjustable speech speed.
+- High contrast.
+- Accessible status indicators.
+- Alternative assessment arrangements.
+
+Do not penalize candidates who cannot or choose not to use camera-based coaching.
+
+## 21. TESTING
+
+Test:
+
+- Speech metric accuracy against labeled test recordings.
+- Transcript processing.
+- Answer evaluation consistency.
+- Camera processing performance.
+- Camera permission denial.
+- Microphone permission denial.
+- WebSocket reconnection.
+- Browser focus events.
+- False-positive integrity events.
+- Data access boundaries.
+- Account deletion.
+- Accessibility.
+- Mobile responsiveness.
+
+Build evaluation datasets using appropriately consented and representative test data.
+
+Do not claim accuracy without measured validation results.
+
+---
+
+# PART D — IMPLEMENTATION EXECUTION RULES
+
+## 22. IMPLEMENT IN PHASES
+
+PHASE 0:
+Inspect the complete repository and existing design.
+
+PHASE 1:
+Create the design system and redesign the application shell.
+
+PHASE 2:
+Redesign landing page, candidate dashboard, stage navigation and profile workspace.
+
+PHASE 3:
+Redesign all 12 stages.
+
+PHASE 4:
+Build the modern interview studio interface.
+
+PHASE 5:
+Implement speech and answer intelligence.
+
+PHASE 6:
+Implement communication analysis and visual coaching.
+
+PHASE 7:
+Implement transparent interview integrity monitoring.
+
+PHASE 8:
+Build the advanced interview report.
+
+PHASE 9:
+Integrate all intelligence with the career roadmap and competency engine.
+
+PHASE 10:
+Run security, accessibility, performance and end-to-end testing.
+
+Do not skip phases.
+
+Do not introduce mock features to make the interface look complete.
+
+## 23. VISUAL ACCEPTANCE CRITERIA
+
+Use browser automation and screenshots to inspect the actual application.
+
+Review:
+
+- Landing page at desktop and mobile sizes.
+- Candidate dashboard.
+- S2 target configuration.
+- Resume workspace.
+- Skill intelligence.
+- Learning workspace.
+- Interview configuration.
+- Live interview studio.
+- Post-interview report.
+- Placement dashboard.
+
+Check:
+
+- Typography consistency.
+- Spacing consistency.
+- Component alignment.
+- Visual hierarchy.
+- Responsiveness.
+- Loading states.
+- Empty states.
+- Error states.
+- Keyboard accessibility.
+
+Do not declare the redesign complete merely because the CSS builds.
+
+The actual browser interface must visibly reflect the new design system.
+
+Compare before-and-after screenshots.
+
+## 24. ENGINEERING DELIVERABLES
+
+Create or update:
+
+docs/DESIGN_SYSTEM.md
+docs/INTERVIEW_INTELLIGENCE_ARCHITECTURE.md
+docs/SPEECH_ANALYSIS.md
+docs/VISUAL_COACHING.md
+docs/INTERVIEW_INTEGRITY.md
+docs/DATA_PRIVACY.md
+docs/TESTING_REPORT.md
+docs/IMPLEMENTATION_PROGRESS.md
+
+For every completed phase, report:
+
+1. Files changed.
+2. Components added.
+3. Backend changes.
+4. Database migrations.
+5. API changes.
+6. Security considerations.
+7. Tests executed.
+8. Actual test results.
+9. Remaining limitations.
+10. Screenshots of the implemented interface.
+
+Do not proceed through the entire project in one uncontrolled code change.
+
+Work phase by phase and preserve all existing functionality.
+
+---
+
+# FINAL PRODUCT VISION
+
+CareerMentor should become a premium AI-powered career readiness platform.
+
+A candidate should be able to:
+
+- Verify their resume.
+- Prove technical competencies.
+- Discover skill gaps.
+- Follow personalized learning plans.
+- Practice realistic interviews.
+- Receive communication coaching.
+- Understand technical mistakes.
+- Review observable presentation feedback.
+- See transparent assessment evidence.
+- Improve through repeated assessment.
+
+An institution should be able to:
+
+- Manage student cohorts.
+- Monitor readiness.
+- Assign mentors.
+- Track competency development.
+- Review placement analytics.
+- Export institutional reports.
+
+The final experience must look like a modern commercial SaaS product, not a traditional college project.
+
+BEGIN WITH A COMPLETE REPOSITORY AND VISUAL AUDIT.
+
+THEN IMPLEMENT THE REDESIGN AND INTERVIEW INTELLIGENCE SYSTEM IN CONTROLLED, TESTED PHASES.
+
+DO NOT JUST DESCRIBE WHAT YOU WOULD BUILD. IMPLEMENT IT.

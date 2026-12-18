@@ -1,0 +1,6 @@
+{
+  "name": "CareerMentor",
+  "description": "Gated step-by-step interview coach with evidence-based resume scoring, skill-gap mapping, multi-round mock interviews, and structured improvement plans.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

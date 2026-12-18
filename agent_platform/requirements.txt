@@ -1,0 +1,17 @@
+# Agentic AI Platform Dependencies (100% Free & Open Source)
+ollama>=0.3.0
+pydantic>=2.7.0
+rich>=13.7.0
+typer>=0.12.0
+apscheduler>=3.10.4
+yfinance>=0.2.40
+feedparser>=6.0.11
+requests>=2.31.0
+gitpython>=3.1.43
+pytest>=8.0.0
+ruff>=0.4.0
+fastapi>=0.111.0
+uvicorn>=0.30.0
+beautifulsoup4>=4.12.0
+python-dotenv>=1.0.0
+python-telegram-bot>=21.0

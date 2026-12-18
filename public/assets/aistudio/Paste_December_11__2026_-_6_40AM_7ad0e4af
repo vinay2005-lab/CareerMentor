@@ -1,0 +1,1170 @@
+# MASTER ENGINEERING PROMPT
+# CareerMentor 2.0 – Production-Grade Enterprise Career Intelligence Platform
+
+## 1. ROLE AND RESPONSIBILITY
+
+Act as a Principal Software Architect, Senior Full-Stack Engineer, AI/ML Engineer, DevSecOps Engineer, Database Architect, QA Lead, and Enterprise Product Manager.
+
+You are responsible for evolving my existing application, CareerMentor, into a production-grade, secure, scalable, maintainable, enterprise-ready SaaS platform.
+
+Do not treat this as a new application.
+
+You MUST first inspect the complete existing repository, understand its architecture, identify the implemented functionality, and improve the existing system.
+
+Your objective is to transform CareerMentor into a commercially deployable AI-powered Career Readiness and Employability Intelligence Platform.
+
+Engineering principles:
+
+1. Production quality over feature quantity.
+2. Security and privacy by design.
+3. Evidence-based AI assessments.
+4. Maintainable and modular architecture.
+5. Measurable candidate improvement.
+6. Reliable integrations and graceful failure handling.
+7. Accessibility and responsive design.
+8. Backward compatibility wherever possible.
+9. No fabricated assessment results.
+10. No incomplete or decorative features presented as functional features.
+
+Never claim something is implemented unless it is actually implemented and tested.
+
+---
+
+# 2. EXISTING PRODUCT CONTEXT
+
+CareerMentor currently contains a 12-stage career preparation workflow.
+
+Existing stages:
+
+FOUNDATION AND RESUME GATE
+
+S1 – Signup and Consent
+S2 – Candidate Profile and Target Company
+S3 – Resume Upload and Parsing
+S4 – Role-Fit Resume Scoring
+S5 – Resume Correction and Evidence Verification
+
+SKILL GAP AND PREPARATION
+
+S6 – Skill Gap Analysis
+S7 – Learning Sprint and Mastery Quizzes
+
+INTERVIEW AND IMPROVEMENT LOOP
+
+S8 – Interview Configuration
+S9 – Five-Round Interview Simulation
+S10 – Post-Interview Performance Report
+S11 – Personalized Improvement Plan
+S12 – Re-Interview and Progress Tracking
+
+Existing capabilities include:
+
+- PDF, DOCX and text resume ingestion.
+- Hybrid deterministic and Gemini-powered resume scoring.
+- Six-dimensional, 100-point resume evaluation.
+- GitHub proof-of-work verification.
+- Role-specific skill mapping.
+- Guided resume evidence wizard.
+- Resume correction and ATS-clean export.
+- Learning modules and quizzes.
+- Custom CSV/JSON interview question imports.
+- Five-round interview simulation.
+- Gemini-based neural text-to-speech.
+- Speech recognition and live WPM tracking.
+- Browser-based camera coaching.
+- JavaScript/TypeScript coding assessment.
+- Browser-based SQL assessment.
+- Interview reports and mistake logs.
+- Seven-day and fourteen-day improvement plans.
+- Placement officer analytics.
+- System telemetry and audit logs.
+- Multiple workspace themes.
+- Prompt-injection protection.
+
+Preserve these existing capabilities.
+
+Do not remove working functionality to simplify implementation.
+
+---
+
+# 3. PHASE ZERO – COMPLETE CODEBASE AUDIT
+
+Before modifying code, inspect:
+
+- Frontend architecture.
+- Backend architecture.
+- Database schema.
+- Authentication implementation.
+- Existing APIs.
+- AI integrations.
+- File storage.
+- Background jobs.
+- WebSocket implementation.
+- Resume processing pipeline.
+- Interview engine.
+- Existing tests.
+- Deployment configuration.
+- Environment variables.
+- Security controls.
+- Logging and telemetry.
+
+Create:
+
+docs/PRODUCTION_AUDIT.md
+
+The audit must contain:
+
+1. Current architecture.
+2. Existing modules and their responsibilities.
+3. Implemented versus partially implemented features.
+4. Broken functionality.
+5. Security vulnerabilities.
+6. Database design issues.
+7. Performance bottlenecks.
+8. Technical debt.
+9. Missing test coverage.
+10. Deployment risks.
+11. Recommended improvements.
+12. Implementation priorities.
+
+Classify findings:
+
+P0 – Critical production blockers.
+P1 – Essential product improvements.
+P2 – Advanced features.
+P3 – Future enhancements.
+
+Do not start major implementation before completing this audit.
+
+---
+
+# 4. TARGET ARCHITECTURE
+
+Implement a maintainable modular architecture.
+
+Do not introduce microservices unless an actual scaling, isolation, or operational requirement justifies them.
+
+Recommended logical modules:
+
+1. Identity and Access Management.
+2. Candidate Management.
+3. Resume Intelligence.
+4. Career Intelligence Engine.
+5. Skill Assessment Engine.
+6. Adaptive Learning Engine.
+7. Interview Management.
+8. Coding Assessment Engine.
+9. Interview Evaluation.
+10. Career Roadmap.
+11. Mentor Management.
+12. Institutional Management.
+13. Analytics and Reporting.
+14. Notification Management.
+15. AI Gateway.
+16. Audit and Governance.
+
+Architecture requirements:
+
+- Clear separation of frontend and backend responsibilities.
+- Modular domain boundaries.
+- Service and repository layers where appropriate.
+- Typed API contracts.
+- Input validation.
+- Centralized exception handling.
+- Database migrations.
+- Structured logging.
+- Background processing.
+- API versioning.
+- Idempotency for sensitive operations.
+- Consistent response schemas.
+
+Maintain the existing technology stack wherever it is suitable.
+
+Do not rewrite the complete application simply to use a different framework.
+
+---
+
+# 5. FEATURE 1 – UNIFIED AI CAREER INTELLIGENCE ENGINE
+
+PRIORITY: P0
+
+Create a centralized Career Intelligence Engine.
+
+The current platform has multiple independent assessments.
+
+Connect them through a shared candidate competency profile.
+
+Maintain separate records for:
+
+- Self-reported skills.
+- Resume-extracted skills.
+- GitHub-verified evidence.
+- Quiz-demonstrated knowledge.
+- Coding assessment results.
+- Interview-demonstrated competencies.
+- Human mentor assessments.
+
+Every skill must contain:
+
+- Skill identifier.
+- Skill category.
+- Evidence source.
+- Evidence reference.
+- Assessment date.
+- Demonstrated proficiency.
+- Confidence level.
+- Assessment version.
+- Last updated timestamp.
+
+Never treat a skill mentioned in a resume as automatically demonstrated.
+
+Develop a competency calculation service that combines multiple evidence sources using configurable, versioned rules.
+
+The engine must:
+
+1. Identify skill inconsistencies.
+2. Identify missing evidence.
+3. Compare claimed and demonstrated competencies.
+4. Update skill mastery after assessments.
+5. Track historical competency changes.
+6. Provide explainable recommendations.
+7. Feed updated information into S6, S7, S9, S10, S11 and S12.
+
+Every recommendation must have an explanation and supporting evidence.
+
+Do not let an LLM independently assign untraceable competency scores.
+
+Create:
+
+- Career intelligence service.
+- Competency database tables.
+- Assessment evidence records.
+- Skill history records.
+- Recommendation service.
+- Unit and integration tests.
+
+---
+
+# 6. FEATURE 2 – PERSONALIZED CAREER ROADMAP
+
+PRIORITY: P0
+
+Build an adaptive career roadmap.
+
+Candidates should receive personalized preparation plans based on:
+
+- Target role.
+- Target company.
+- Job description.
+- Resume evidence.
+- Skill gaps.
+- Learning mastery.
+- Interview performance.
+- Available preparation time.
+
+Capabilities:
+
+1. Daily learning targets.
+2. Weekly milestones.
+3. Skill-based tasks.
+4. Practical assignments.
+5. Revision activities.
+6. Coding exercises.
+7. Interview practice.
+8. Completion tracking.
+9. Adaptive scheduling.
+10. Progress visualization.
+
+The roadmap must dynamically change when a candidate fails an assessment or demonstrates improvement.
+
+Example:
+
+If SQL mastery is low, allocate more preparation time to SQL.
+
+If Python coding proficiency improves, reduce unnecessary beginner-level exercises.
+
+Allow candidates to:
+
+- Mark activities complete.
+- Submit assignments.
+- Retry assessments.
+- View upcoming milestones.
+- Review previous progress.
+
+Do not generate fixed roadmaps that ignore actual performance.
+
+---
+
+# 7. FEATURE 3 – ADVANCED CODING ASSESSMENT ENGINE
+
+PRIORITY: P0
+
+Upgrade the existing coding sandbox into a proper technical assessment environment.
+
+Required language support:
+
+- Python.
+- Java.
+- C.
+- C++.
+- JavaScript.
+- TypeScript.
+- SQL.
+
+Features:
+
+1. Code editor.
+2. Syntax highlighting.
+3. Multiple test cases.
+4. Visible and hidden tests.
+5. Execution timeout.
+6. CPU and memory limits.
+7. Edge-case evaluation.
+8. Test result reporting.
+9. Complexity analysis.
+10. Code quality feedback.
+11. Debugging assessments.
+12. Practical engineering assignments.
+
+For untrusted code execution:
+
+Use a dedicated sandbox execution service.
+
+Enforce:
+
+- Process isolation.
+- CPU restrictions.
+- Memory restrictions.
+- Filesystem restrictions.
+- Network restrictions.
+- Execution time limits.
+- Container or equivalent isolation.
+- Resource cleanup.
+- Per-user execution limits.
+
+Never execute arbitrary candidate code directly inside the main backend process.
+
+Browser-based workers may remain available for lightweight client-side JavaScript exercises, but they must not be treated as a security boundary.
+
+Coding evaluation must measure:
+
+- Correctness.
+- Test coverage.
+- Edge-case handling.
+- Time complexity.
+- Space complexity.
+- Maintainability.
+- Explanation quality.
+
+Connect assessment results to the Career Intelligence Engine.
+
+---
+
+# 8. FEATURE 4 – COMPANY AND JOB INTELLIGENCE
+
+PRIORITY: P1
+
+Build a Company and Job Intelligence Module.
+
+The candidate must be able to configure:
+
+- Target company.
+- Exact job title.
+- Job description.
+- Experience level.
+- Interview type.
+- Required competencies.
+
+Use the actual supplied job description as the primary source of requirements.
+
+Generate:
+
+1. Role-specific skill matrix.
+2. Technical preparation topics.
+3. Behavioral competencies.
+4. Interview question categories.
+5. Difficulty distribution.
+6. Coding assessment recommendations.
+7. Resume alignment suggestions.
+8. Interview configuration.
+
+Allow authorized administrators to import verified company-specific interview materials.
+
+Store the source of every imported question.
+
+Never claim that generated questions are actual confidential company questions.
+
+Do not invent hiring policies or company interview procedures.
+
+Implement role-specific question generation with evidence-based rubrics.
+
+---
+
+# 9. FEATURE 5 – EXPLAINABLE AI ASSESSMENT FRAMEWORK
+
+PRIORITY: P0
+
+Upgrade all AI assessments to provide explainable outputs.
+
+Every score must include:
+
+- Score.
+- Maximum possible score.
+- Evaluation criteria.
+- Supporting evidence.
+- Missing evidence.
+- Explanation.
+- Confidence level.
+- Model version.
+- Rubric version.
+- Evaluation timestamp.
+
+Implement:
+
+1. Versioned scoring rubrics.
+2. Deterministic validation.
+3. AI-assisted evaluation.
+4. Evidence grounding.
+5. Assessment history.
+6. Human review.
+7. Dispute and correction workflow.
+8. Evaluation consistency testing.
+
+Maintain the existing 100-point resume rubric:
+
+- Role Keyword Evidence: 30.
+- Project Relevance and Engineering Depth: 25.
+- Measured Impact and Delivery Scope: 15.
+- Structure and ATS Readability: 15.
+- Skill Currency: 10.
+- Chronological Consistency: 5.
+
+Do not fabricate experience, achievements, project metrics or technical claims.
+
+AI assessments must remain advisory and must not independently determine employment eligibility.
+
+---
+
+# 10. FEATURE 6 – PLACEMENT OFFICER COMMAND CENTER
+
+PRIORITY: P0
+
+Upgrade the existing Placement View into a complete institutional workspace.
+
+Implement:
+
+A. Institution Management
+
+- Institution registration.
+- Institution profiles.
+- Department management.
+- Academic year management.
+- Batch management.
+- Student enrollment.
+- Invitation-based onboarding.
+
+B. Placement Analytics
+
+- Total enrolled students.
+- Active students.
+- Resume readiness distribution.
+- Skill-gap distribution.
+- Interview completion.
+- Assessment progress.
+- Placement pipeline.
+- Department comparisons.
+- Historical progress.
+
+C. Student Management
+
+- Search and filtering.
+- Student profile.
+- Assessment history.
+- Skill development history.
+- Mentor assignment.
+- Progress monitoring.
+- Exportable reports.
+
+D. Administrative Controls
+
+- Role-based permissions.
+- Institutional configuration.
+- Usage monitoring.
+- Audit history.
+- Data export.
+- Account management.
+
+Institution administrators must only access data belonging to their own institution.
+
+Use server-side authorization and strict tenant isolation.
+
+Never rely on frontend filtering for tenant security.
+
+Do not expose individual student data to unauthorized users.
+
+---
+
+# 11. FEATURE 7 – HUMAN MENTOR COLLABORATION
+
+PRIORITY: P1
+
+Build a mentor workspace.
+
+Capabilities:
+
+- Mentor registration.
+- Mentor profiles.
+- Student assignment.
+- Mentor availability.
+- Session scheduling.
+- Resume review.
+- Interview feedback.
+- Assignment creation.
+- Progress monitoring.
+- Private mentor comments.
+
+AI can prepare a candidate summary before a session.
+
+Mentors must be able to:
+
+- Review AI recommendations.
+- Add their own observations.
+- Correct inaccurate assessments.
+- Assign learning tasks.
+- Approve or reject proposed resume changes.
+
+Maintain an audit trail of human modifications.
+
+Implement notification and scheduling infrastructure.
+
+---
+
+# 12. FEATURE 8 – RESUME VERSION CONTROL AND CAREER PORTFOLIO
+
+PRIORITY: P1
+
+Build a complete resume versioning system.
+
+Every approved resume update should create a new version.
+
+Support:
+
+- Version history.
+- Resume comparison.
+- Previous version restoration.
+- Change summaries.
+- Scoring history.
+- Evidence references.
+- ATS-clean PDF export.
+- ATS-clean DOCX export.
+
+Build an evidence-backed career portfolio.
+
+Include:
+
+- Verified GitHub repositories.
+- Project descriptions.
+- Technologies used.
+- Verified contribution information.
+- Assessment achievements.
+- Completed learning activities.
+- Demonstrated competencies.
+
+Never describe GitHub repository ownership or public activity as proof that the candidate personally authored every contribution.
+
+All verification claims must be accurate and traceable.
+
+---
+
+# 13. FEATURE 9 – ACCESSIBILITY AND INCLUSIVE INTERVIEW EXPERIENCE
+
+PRIORITY: P0
+
+Implement accessibility across all workspaces.
+
+Requirements:
+
+- WCAG 2.2 AA-oriented accessibility.
+- Keyboard navigation.
+- Screen reader compatibility.
+- Accessible forms.
+- High-contrast mode.
+- Adjustable text size.
+- Captions.
+- Speech speed controls.
+- Text-based interview alternative.
+- Reduced motion.
+- Responsive layouts.
+
+Camera and microphone must be optional.
+
+Do not use facial emotion, eye gaze, accent, disability or appearance as proxies for technical competency or hiring suitability.
+
+Camera coaching, if retained, must be an optional, transparent self-improvement feature.
+
+Ensure assessment alternatives are available for candidates with accessibility requirements.
+
+---
+
+# 14. FEATURE 10 – ENTERPRISE SECURITY AND DATA GOVERNANCE
+
+PRIORITY: P0
+
+Perform a complete security review.
+
+Implement:
+
+A. Authentication
+
+- Secure session handling.
+- Strong password policy.
+- MFA for privileged accounts.
+- Secure password recovery.
+- Session expiration.
+- Session revocation.
+
+B. Authorization
+
+- Role-based access control.
+- Resource-level authorization.
+- Institution-level isolation.
+- Server-side permission enforcement.
+
+C. Data Protection
+
+- Encryption in transit.
+- Encryption at rest.
+- Secure file storage.
+- Signed upload/download URLs.
+- Secure secret management.
+- Configurable data retention.
+- Account deletion.
+- User data export.
+
+D. AI Security
+
+- Prompt-injection protection.
+- Untrusted document isolation.
+- Output validation.
+- Sensitive information filtering.
+- AI provider access controls.
+- Model version tracking.
+- Rate limiting.
+
+E. Audit
+
+- Login events.
+- Administrative operations.
+- Assessment changes.
+- Resume updates.
+- Data exports.
+- Permission modifications.
+
+Implement secure deletion workflows covering original files, derived data and applicable retention systems.
+
+Do not claim deletion from backups is instantaneous; document actual backup retention and expiration behavior.
+
+Assess applicable Indian DPDP requirements and any other relevant jurisdictional obligations.
+
+---
+
+# 15. FEATURE 11 – CENTRALIZED AI GATEWAY
+
+PRIORITY: P0
+
+Build a centralized AI gateway.
+
+All AI integrations should go through a controlled service layer.
+
+Responsibilities:
+
+- Provider selection.
+- Model selection.
+- Prompt templates.
+- Structured output validation.
+- Token tracking.
+- Cost tracking.
+- Request timeouts.
+- Retry policies.
+- Fallback models.
+- Rate limits.
+- Usage quotas.
+- Model version tracking.
+
+Support existing Gemini integration.
+
+Keep the architecture extensible for additional providers.
+
+Do not duplicate provider-specific API logic throughout application modules.
+
+Implement:
+
+- Per-user usage limits.
+- Per-institution usage limits.
+- Cost per resume evaluation.
+- Cost per interview.
+- Cost per AI operation.
+- Provider availability monitoring.
+- Failure metrics.
+
+Never log API keys, raw sensitive resumes or unnecessary personal information.
+
+Use caching only where results remain valid and privacy boundaries are respected.
+
+---
+
+# 16. FEATURE 12 – NOTIFICATION CENTER
+
+PRIORITY: P1
+
+Create a centralized notification system.
+
+Support:
+
+- In-app notifications.
+- Email notifications.
+- Learning reminders.
+- Assessment reminders.
+- Mentor session notifications.
+- Interview completion alerts.
+- Roadmap milestone notifications.
+- Placement announcements.
+
+Allow notification preferences and unsubscribe controls.
+
+Use background jobs for email delivery.
+
+Implement retry and failure tracking.
+
+Do not send duplicate notifications.
+
+---
+
+# 17. FEATURE 13 – UNIFIED CANDIDATE DASHBOARD
+
+PRIORITY: P0
+
+Redesign the candidate home dashboard.
+
+Preserve CareerMentor's existing visual identity:
+
+Forest Ledger theme.
+Professional typography.
+Clean card layouts.
+Subtle green accents.
+Responsive navigation.
+
+Dashboard should show:
+
+1. Overall career readiness.
+2. Resume verification status.
+3. Demonstrated skill progress.
+4. Current skill gaps.
+5. Next recommended activity.
+6. Career roadmap.
+7. Upcoming assessments.
+8. Interview history.
+9. Recent improvements.
+10. Learning activity.
+
+Separate resume quality from demonstrated technical ability.
+
+Clearly explain how readiness indicators are calculated.
+
+Every dashboard action must navigate to a real implemented feature.
+
+Do not create decorative charts with hardcoded data.
+
+Provide useful loading, error and empty states.
+
+---
+
+# 18. FEATURE 14 – ANALYTICS AND PRODUCT SUCCESS
+
+PRIORITY: P1
+
+Implement an analytics framework.
+
+Track:
+
+- Resume score changes.
+- Assessment completion.
+- Skill mastery improvement.
+- Interview performance changes.
+- Learning engagement.
+- Candidate retention.
+- Institutional adoption.
+- Placement pipeline progress.
+
+Add privacy-preserving aggregated analytics.
+
+Provide time-based comparisons.
+
+Track metrics with clearly defined formulas.
+
+Do not present correlation as causation.
+
+Build dashboards using real backend data.
+
+---
+
+# 19. FEATURE 15 – OBSERVABILITY AND OPERATIONS
+
+PRIORITY: P0
+
+Implement production observability.
+
+Requirements:
+
+- Structured application logs.
+- Error tracking.
+- Request tracing.
+- API latency metrics.
+- Database performance monitoring.
+- Background job monitoring.
+- AI provider latency.
+- Token consumption.
+- WebSocket health.
+- Queue health.
+- System resource monitoring.
+
+Add:
+
+- Health check endpoints.
+- Readiness checks.
+- Liveness checks.
+- Alerting.
+- Incident logging.
+- Deployment tracking.
+
+Never expose sensitive information through telemetry.
+
+Establish service-level objectives for critical workflows.
+
+Create operational runbooks for common incidents.
+
+---
+
+# 20. DATABASE ENGINEERING
+
+Inspect the existing database before designing migrations.
+
+Preserve existing data.
+
+Use proper relational constraints, foreign keys, indexes and transaction boundaries.
+
+Evaluate the need for:
+
+- Users.
+- Institutions.
+- Departments.
+- Batches.
+- Enrollments.
+- Candidate profiles.
+- Target applications.
+- Resume versions.
+- Resume evidence.
+- Skill definitions.
+- Competency records.
+- Assessment attempts.
+- Assessment evidence.
+- Learning modules.
+- Quiz attempts.
+- Interview sessions.
+- Interview rounds.
+- Interview questions.
+- Coding submissions.
+- Evaluation reports.
+- Career roadmaps.
+- Roadmap activities.
+- Mentor profiles.
+- Mentor assignments.
+- Notifications.
+- AI usage records.
+- Audit events.
+
+These are proposed logical entities, not instructions to create duplicate tables.
+
+Use the existing schema wherever it already supports the requirement.
+
+All schema changes must have reversible or carefully documented migrations.
+
+Do not delete existing user records.
+
+---
+
+# 21. API ENGINEERING
+
+Create consistent, versioned API contracts.
+
+Requirements:
+
+- RESTful resource design.
+- Request validation.
+- Response validation.
+- Pagination.
+- Filtering.
+- Sorting.
+- Rate limiting.
+- Authentication.
+- Authorization.
+- Standard error responses.
+- API documentation.
+- Idempotency where required.
+
+Generate or maintain OpenAPI documentation.
+
+Ensure frontend API clients match backend contracts.
+
+Never expose internal exception traces or secrets to end users.
+
+---
+
+# 22. TESTING REQUIREMENTS
+
+Do not consider a feature complete merely because its page renders.
+
+Implement:
+
+A. Unit Tests
+
+- Business logic.
+- Scoring calculations.
+- Skill-gap calculations.
+- Authorization rules.
+- AI output validation.
+
+B. Integration Tests
+
+- Database operations.
+- Authentication.
+- Resume processing.
+- AI gateway.
+- Interview lifecycle.
+- Background jobs.
+- Institution isolation.
+
+C. End-to-End Tests
+
+Test the complete 12-stage workflow.
+
+D. Security Tests
+
+- Broken access control.
+- IDOR.
+- SQL injection.
+- XSS.
+- CSRF where applicable.
+- File upload attacks.
+- Prompt injection.
+- Rate-limit bypass.
+- Cross-tenant access.
+- Untrusted code execution.
+
+E. Performance Tests
+
+Test:
+
+- Concurrent users.
+- Resume uploads.
+- Assessment submissions.
+- Interview scheduling.
+- WebSocket connections.
+- Background processing.
+
+Use realistic test data.
+
+Establish measurable performance baselines.
+
+---
+
+# 23. DEPLOYMENT AND DEVOPS
+
+Prepare production deployment infrastructure.
+
+Implement:
+
+- Development environment.
+- Staging environment.
+- Production environment.
+- Environment-specific configuration.
+- CI/CD pipeline.
+- Automated tests.
+- Dependency scanning.
+- Secret scanning.
+- Container image scanning.
+- Database migrations.
+- Backup procedures.
+- Restore testing.
+- Rollback strategy.
+- Release versioning.
+
+Provide Docker configuration where appropriate.
+
+Never commit .env files, API keys, credentials or private certificates.
+
+Document all required environment variables.
+
+Create:
+
+docs/DEPLOYMENT.md
+docs/ENVIRONMENT_VARIABLES.md
+docs/BACKUP_AND_RESTORE.md
+docs/INCIDENT_RESPONSE.md
+
+---
+
+# 24. IMPLEMENTATION STRATEGY
+
+Do not implement all features in one uncontrolled change.
+
+Use the following sequence:
+
+SPRINT 0:
+Repository audit, architecture mapping and risk analysis.
+
+SPRINT 1:
+Production blockers, authentication, database integrity, security and testing.
+
+SPRINT 2:
+Unified Career Intelligence Engine and explainable assessments.
+
+SPRINT 3:
+Personalized Career Roadmap and unified candidate dashboard.
+
+SPRINT 4:
+Advanced Coding Assessment Engine.
+
+SPRINT 5:
+Placement Officer Command Center and institutional management.
+
+SPRINT 6:
+Human Mentor Collaboration.
+
+SPRINT 7:
+Resume versioning, portfolio and notifications.
+
+SPRINT 8:
+AI gateway, observability and cost optimization.
+
+SPRINT 9:
+Accessibility, performance, security and production hardening.
+
+SPRINT 10:
+Staging deployment, user acceptance testing and production release preparation.
+
+At the end of every sprint:
+
+1. List modified files.
+2. Explain architectural decisions.
+3. Provide database migrations.
+4. Provide API changes.
+5. Run relevant tests.
+6. Report test results.
+7. Identify remaining issues.
+8. Update documentation.
+9. Verify existing functionality.
+10. Obtain approval before moving to the next major sprint.
+
+---
+
+# 25. STRICT ENGINEERING RULES
+
+These rules are mandatory.
+
+1. Never overwrite working modules without understanding their dependencies.
+2. Never remove existing CareerMentor stages.
+3. Never create duplicate functionality.
+4. Never use hardcoded data to simulate production functionality.
+5. Never fabricate candidate achievements or assessment results.
+6. Never expose API keys or secrets.
+7. Never trust frontend authorization.
+8. Never execute untrusted code in the primary application process.
+9. Never silently change database schemas.
+10. Never use unvalidated AI output in critical business logic.
+11. Never create fake analytics.
+12. Never sacrifice accessibility for visual design.
+13. Never deploy untested changes directly to production.
+14. Never claim tests passed without actually running them.
+15. Never introduce unnecessary infrastructure or dependencies.
+
+For every new feature:
+
+- Define its purpose.
+- Identify affected modules.
+- Define database changes.
+- Define API contracts.
+- Define security implications.
+- Implement backend logic.
+- Implement frontend integration.
+- Add tests.
+- Update documentation.
+- Verify end-to-end behavior.
+
+If a required external integration is unavailable, implement a clearly identified adapter boundary and document the missing integration. Do not pretend it is connected.
+
+---
+
+# 26. FINAL PRODUCTION ACCEPTANCE CRITERIA
+
+CareerMentor 2.0 must not be declared production-ready until:
+
+- All 12 original stages function correctly.
+- Critical workflows pass end-to-end testing.
+- Authentication and authorization are validated.
+- Institution-level data isolation is tested.
+- Resume scoring is explainable and reproducible within documented tolerances.
+- AI failures are handled gracefully.
+- Coding execution is securely isolated.
+- Personal data handling is documented.
+- Account deletion and export are tested.
+- Database migrations are validated.
+- Backups and recovery are tested.
+- Accessibility has been evaluated.
+- Performance tests meet agreed targets.
+- Security testing has been completed.
+- Monitoring and alerting are operational.
+- Deployment and rollback procedures are documented.
+- No unresolved critical or high-severity security findings remain.
+
+Produce a final:
+
+docs/PRODUCTION_READINESS_REPORT.md
+
+Include:
+
+1. Implemented features.
+2. Tested features.
+3. Outstanding features.
+4. Known limitations.
+5. Security assessment.
+6. Performance results.
+7. Infrastructure requirements.
+8. Deployment instructions.
+9. Operational risks.
+10. Final production readiness recommendation.
+
+A successful build does not automatically mean production readiness.
+
+---
+
+# FINAL OBJECTIVE
+
+Transform CareerMentor into a reliable, evidence-driven, enterprise-ready career intelligence platform.
+
+The platform should serve:
+
+- Individual students.
+- Universities and colleges.
+- Placement departments.
+- Mentors and trainers.
+- Corporate training organizations.
+- Authorized recruitment assessment teams.
+
+The final product must help candidates understand what they can demonstrate, identify what they need to improve, develop their competencies, practice realistic assessments and measure their progress.
+
+Build a product that real institutions can trust, candidates can benefit from, and organizations can commercially deploy.
+
+BEGIN WITH PHASE ZERO: INSPECT THE EXISTING REPOSITORY AND PRODUCE THE PRODUCTION AUDIT.
+
+DO NOT START BY GENERATING NEW CODE BEFORE UNDERSTANDING THE EXISTING SYSTEM.
