@@ -39,11 +39,11 @@ interface StageResumePipelineProps {
   onUnlockNext: () => void;
 }
 
-const SAMPLE_WEAK_ECE_RESUME = `Priya Nair
-priya.nair@ece-student.edu | +91 98765 43210 | Bengaluru
+const SAMPLE_WEAK_ECE_RESUME = `Vinay M
+vinay@CSE-student.edu | +91 98765 43210 | Bengaluru
 
 EDUCATION
-B.Tech in Electronics and Communication Engineering, VTU (2023 - 2027)
+B.Tech in Computer Science & Engineering, VTU (2023 - 2027)
 
 PROJECTS
 Smart Home Temperature Monitor

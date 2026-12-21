@@ -65,7 +65,7 @@ describe('CareerMentor 2.0 Platform End-to-End Verification (Sprints 2–10)', (
 
     // Mentor account signup
     const mRes = await request(app).post('/api/auth/signup').send({
-      name: 'Dr. Priya Mentor',
+      name: 'Dr. Vinay M Mentor',
       email: 'mentor.alpha@campus.edu',
       password: 'Password123',
       consents: { data_use: true },

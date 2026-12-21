@@ -122,3 +122,13 @@ Key environment variables (see `docs/ENVIRONMENT_VARIABLES.md` and `.env.example
 - `GET /api/openapi.json` serves full OpenAPI `3.0.3` specification.
 - `GET /api/observability` (staff/admin RBAC) exposes rolling HTTP latency percentiles (`p50Ms`, `p95Ms`, `avgMs`), 5xx rate, active `/ws/interview` count, database counts, and AI quota usage.
 - `GET /api/ai/quota` lets authenticated users inspect remaining 24-hour AI calls.
+
+
+
+
+
+
+
+
+
+http://127.0.0.1:3000/progress
